@@ -43,7 +43,7 @@ cd matlab/doa_sml; test_all
 |---|---|---|
 | theory values (SML theory, PDML and CRB_X; Fig. 1 curves) | `python/paper/chk_id.py`; MATLAB `test_all` | identical |
 | Fig. 1 | `python/paper/mc_fig.py` (`nom`), `make_fig.py`; MATLAB `run_fig1` | identical values: the numbers quoted with Fig. 1 in Section V are reproduced exactly |
-| Table II | `python/paper/mc_T.py`, `an_T.py`; MATLAB `run_Tsweep` | not re-run: the seeds of the original runs were not recorded; `reference/res_T.txt` is their output |
+| Table II | `python/paper/mc_T.py`, `an_T.py`; MATLAB `run_Tsweep` | statistically: the seeds of the original runs were not recorded (`reference/res_T.txt` is their output); a re-run with seeds 11–18 (`reference/an_T_seeds11-18.txt`) shows the same pattern, with differences of at most 0.2 dB, within the Monte Carlo error |
 | Table III | `python/paper/mc_rescue.py` + `an_rescue.py` (rows 1–5), `mc_order.py` (order row), `mc_fig.py` (`rand`) + `make_fig.py` (other rows); MATLAB `run_random` (rows 1–5) | identical |
 | Table IV | compiled from Tables III and S5 and the operation counts of Proposition 7 | — |
 | Table V | `python/paper/test_cf2.py`; MATLAB `run_alg1_table` | identical |

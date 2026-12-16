@@ -29,12 +29,12 @@ Times are for one core (Python 3.13).
 | `chk_thm.py` | numerical check of the Fisher and Hessian bounds used in the proof of Theorem 10 | `python3 chk_thm.py` | < 1 s |
 | `chk_onestep.py` | uniformity of the one-step estimator (Theorem 10, Corollary 2) | `python3 chk_onestep.py` | 10 s |
 | `mc_fig.py`, `make_fig.py` | Fig. 1 (`fig_mse_snr.pdf`) and the numbers quoted with it; Table III, rows "estimated order: fail." and baselines | `python3 mc_fig.py nom SNR 120` for SNR = −5, 0, …, 30; `python3 mc_fig.py rand SNR 240` for SNR = 0, 10, 20, 30; then `python3 make_fig.py` | 35 s per `nom` SNR, 70 s per `rand` SNR |
-| `mc_T.py`, `an_T.py` | Table II | `python3 mc_T.py SNR T 400 SEED` for the eight (SNR, T) pairs, then `python3 an_T.py` | |
+| `mc_T.py`, `an_T.py` | Table II | `python3 mc_T.py SNR T 400 SEED` for the eight (SNR, T) pairs, then `python3 an_T.py` (the seeds of the paper's runs were not recorded; `reference/an_T_seeds11-18.txt` used seeds 11–18) | 15–25 s per pair |
 | `mc_rescue.py`, `an_rescue.py` | Table III, rows 1–5 | `python3 mc_rescue.py SNR 0 60 8` for SNR = 0, 10, 20, 30, then `python3 an_rescue.py` | 1.5–3 min per SNR |
 | `mc_order.py` | Table III, row "order (v), per group" | `python3 mc_order.py SNR rand 240` for SNR = 0, 10, 20, 30 | 0.5–1.5 min per SNR |
 | `test_cf2.py` | Table V (Algorithm 1) | `python3 test_cf2.py` | 25 s |
 | `mp_card.py` | Table S5 and the pencil row of Table IV | `python3 mp_card.py` | 10 s |
-| `make_fig_loss.py` | Fig. S6 (`fig_loss.pdf`) | `python3 make_fig_loss.py` | |
+| `make_fig_loss.py` | Fig. S6 (`fig_loss.pdf`) | `python3 make_fig_loss.py` | 25 s |
 | `e1_checks.py`, `e1b.py`, `e1b_fix.py`, `gen_check.py` | Table S11 | `python3 e1_checks.py` etc. | < 10 s each |
 | `e2_rates.py` | Table S12 | `python3 e2_rates.py` | 5 s |
 | `e3_gen.py`, `an_gen.py` | Table S13, rows 1–3 | `python3 e3_gen.py SNR 200` for SNR = 10, 20, 30, then `python3 an_gen.py` | 30 s per SNR |
