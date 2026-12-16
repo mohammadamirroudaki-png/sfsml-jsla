@@ -1,0 +1,42 @@
+--- correlation sweep (Delta=6, SNR=10): alpha2 = alpha1 + eta (alpha2def - alpha1)
+eta=1: corr=5.16e-01 amuse=1.26e-04 eps=1.82e-04 epsb=1.84e-04 simple=3.21e-04 sep=1.06e-01 sobi3=1.51e-02
+eta=0.5: corr=3.33e-01 amuse=8.43e-05 eps=1.06e-04 epsb=1.07e-04 simple=1.69e-04 sep=6.39e-02 sobi3=1.10e-02
+eta=0.25: corr=3.39e-01 amuse=9.05e-05 eps=1.07e-04 epsb=1.09e-04 simple=1.72e-04 sep=3.04e-02 sobi3=2.11e-02
+eta=0.1: corr=4.44e-01 amuse=1.14e-04 eps=1.42e-04 epsb=1.44e-04 simple=2.43e-04 sep=3.52e-02 sobi3=2.94e-02
+eta=0.05: corr=4.84e-01 amuse=1.26e-04 eps=1.62e-04 epsb=1.64e-04 simple=2.82e-04 sep=3.84e-02 sobi3=3.16e-02
+eta=0.02: corr=5.08e-01 amuse=1.34e-04 eps=1.76e-04 epsb=1.79e-04 simple=3.11e-04 sep=4.01e-02 sobi3=3.27e-02
+eta=0.01: corr=5.16e-01 amuse=1.37e-04 eps=1.82e-04 epsb=1.84e-04 simple=3.21e-04 sep=4.06e-02 sobi3=3.31e-02
+--- Delta sweep (SNR=10)
+Delta=40: corr=4.36e-02 amuse=7.31e-05 eps=7.33e-05 epsb=7.42e-05 simple=8.21e-05 sep=1.44e-04 sobi3=8.68e-05
+Delta=20: corr=1.33e-01 amuse=7.54e-05 eps=7.74e-05 epsb=7.83e-05 simple=1.00e-04 sep=5.31e-03 sobi3=5.31e-04
+Delta=12: corr=2.53e-01 amuse=7.97e-05 eps=9.04e-05 epsb=9.15e-05 simple=1.34e-04 sep=2.91e-02 sobi3=5.53e-03
+Delta=8: corr=5.20e-01 amuse=1.31e-04 eps=1.84e-04 epsb=1.86e-04 simple=3.26e-04 sep=9.43e-02 sobi3=1.02e-02
+Delta=6: corr=5.16e-01 amuse=1.26e-04 eps=1.82e-04 epsb=1.84e-04 simple=3.21e-04 sep=1.06e-01 sobi3=1.51e-02
+Delta=4: corr=3.97e-01 amuse=8.78e-05 eps=1.24e-04 epsb=1.26e-04 simple=2.06e-04 sep=6.43e-02 sobi3=1.65e-02
+Delta=3: corr=3.17e-01 amuse=7.02e-05 eps=1.02e-04 epsb=1.04e-04 simple=1.61e-04 sep=4.80e-02 sobi3=2.30e-02
+Delta=2: corr=2.64e-01 amuse=6.32e-05 eps=9.22e-05 epsb=9.33e-05 simple=1.38e-04 sep=3.98e-02 sobi3=2.56e-02
+--- spectral similarity rho2 (rho1=0.7, Delta=6, SNR=10)
+rho2=-0.3: corr=5.16e-01 amuse=1.26e-04 eps=1.82e-04 epsb=1.84e-04 simple=3.21e-04 sep=1.06e-01 sobi3=1.51e-02
+rho2=0.0: corr=5.16e-01 amuse=1.24e-04 eps=1.69e-04 epsb=1.72e-04 simple=3.21e-04 sep=2.43e-01 sobi3=1.17e-02
+rho2=0.3: corr=5.16e-01 amuse=1.30e-04 eps=1.80e-04 epsb=1.84e-04 simple=3.21e-04 sep=5.60e-01 sobi3=1.51e-02
+rho2=0.5: corr=5.16e-01 amuse=1.46e-04 eps=2.11e-04 epsb=2.15e-04 simple=3.21e-04 sep=1.03e+00 sobi3=7.24e-02
+rho2=0.6: corr=5.16e-01 amuse=2.35e-04 eps=2.43e-04 epsb=2.48e-04 simple=3.21e-04 sep=1.43e+00 sobi3=1.25e-01
+rho2=0.65: corr=5.16e-01 amuse=3.16e-04 eps=2.67e-04 epsb=2.74e-04 simple=3.21e-04 sep=1.67e+00 sobi3=1.60e-01
+rho2=0.68: corr=5.16e-01 amuse=3.83e-04 eps=2.87e-04 epsb=2.93e-04 simple=3.21e-04 sep=1.83e+00 sobi3=1.83e-01
+--- number of lags L (uniform JD) vs optimal in-subspace processing (Delta=6)
+{'snr': 0, 'L': 1, 'sobi': np.float64(0.008042953356198757), 'opt': np.float64(0.008042953361039995), 'r': np.float64(0.001285411110153456)}
+{'snr': 0, 'L': 2, 'sobi': np.float64(0.015010049226850564), 'opt': np.float64(0.0078046368515916065), 'r': np.float64(1.3634112342009175e-05)}
+{'snr': 0, 'L': 3, 'sobi': np.float64(0.030082615348877573), 'opt': np.float64(0.0078024461234502684), 'r': np.float64(1.7618329217761186e-07)}
+{'snr': 0, 'L': 4, 'sobi': np.float64(0.04110616686385815), 'opt': np.float64(0.007802425708969052), 'r': np.float64(2.129807885609125e-09)}
+{'snr': 0, 'L': 5, 'sobi': np.float64(0.04913802647192078), 'opt': np.float64(0.007802425510326838), 'r': np.float64(2.460298631490332e-11)}
+{'snr': 10, 'L': 1, 'sobi': np.float64(0.00012600255347217093), 'opt': np.float64(0.0001260025408194032), 'r': np.float64(8.320305082243351e-06)}
+{'snr': 10, 'L': 2, 'sobi': np.float64(0.007372883494924931), 'opt': np.float64(0.00012519845541447694), 'r': np.float64(1.488030143548258e-09)}
+{'snr': 10, 'L': 3, 'sobi': np.float64(0.015103405405774373), 'opt': np.float64(0.00012519832319624058), 'r': np.float64(4.118927421359331e-13)}
+{'snr': 10, 'L': 4, 'sobi': np.float64(0.020260377200516544), 'opt': np.float64(0.00012519832209179071), 'r': np.float64(1.2145839889399213e-13)}
+{'snr': 10, 'L': 5, 'sobi': np.float64(0.023732166447013148), 'opt': np.float64(0.000125198323855491), 'r': np.float64(1.4417356197782283e-12)}
+{'snr': 20, 'L': 1, 'sobi': np.float64(1.3797817406402402e-06), 'opt': np.float64(1.3797854037100876e-06), 'r': np.float64(2.1494053648041245e-08)}
+{'snr': 20, 'L': 2, 'sobi': np.float64(0.001870863656761701), 'opt': np.float64(1.3766458228925416e-06), 'r': np.float64(2.205347016115411e-12)}
+{'snr': 20, 'L': 3, 'sobi': np.float64(0.0037287812916864116), 'opt': np.float64(1.3766476758547697e-06), 'r': np.float64(2.4948931809376518e-12)}
+{'snr': 20, 'L': 4, 'sobi': np.float64(0.004932748400440667), 'opt': np.float64(1.3766465247755377e-06), 'r': np.float64(4.274358644806853e-12)}
+{'snr': 20, 'L': 5, 'sobi': np.float64(0.005726337054794417), 'opt': np.float64(1.3766472368725857e-06), 'r': np.float64(2.6327828805960962e-12)}
+done

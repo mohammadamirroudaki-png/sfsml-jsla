@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper it accompanies."
+title: "sfsml-jsla: code for search-free stochastic ML joint localization and association of independent sources with coherent multipath"
+authors:
+  - family-names: Roudaki
+    given-names: Mohammadamir
+    orcid: "https://orcid.org/0009-0002-2620-7934"
+    affiliation: "Department of Electrical and Computer Engineering, Shiraz University"
+license: MIT
+repository-code: "https://github.com/mohammadamirroudaki-png/sfsml-jsla"
+preferred-citation:
+  type: unpublished
+  title: "Search-Free Stochastic ML Joint Localization and Association of Independent Sources With Coherent Multipath"
+  authors:
+    - family-names: Roudaki
+      given-names: Mohammadamir
+      orcid: "https://orcid.org/0009-0002-2620-7934"

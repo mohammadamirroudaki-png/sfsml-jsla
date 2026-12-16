@@ -1,0 +1,4 @@
+SNR 0 rand: groups 480 | correct 76.2% under 19.2% over 4.6% | 32 s
+SNR 10 rand: groups 480 | correct 91.0% under 6.0% over 2.9% | 41 s
+SNR 20 rand: groups 480 | correct 97.5% under 1.0% over 1.5% | 74 s
+SNR 30 rand: groups 480 | correct 99.2% under 0.0% over 0.8% | 76 s

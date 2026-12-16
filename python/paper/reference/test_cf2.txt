@@ -1,0 +1,4 @@
+SNR  0: SML(true) +0.91 dB | one SML step after n PDML-GN steps: n=0 +2.59 (fail 27) n=1 +1.28 (fail 10) n=2 +1.79 (fail 7) n=3 +2.04 (fail 6)
+SNR 10: SML(true) +0.09 dB | one SML step after n PDML-GN steps: n=0 +3.19 (fail 67) n=1 +0.23 (fail 9) n=2 +0.15 (fail 2) n=3 +0.08 (fail 0)
+SNR 20: SML(true) -0.25 dB | one SML step after n PDML-GN steps: n=0 +7.90 (fail 138) n=1 +0.41 (fail 21) n=2 -0.25 (fail 2) n=3 -0.25 (fail 0)
+SNR 30: SML(true) +0.65 dB | one SML step after n PDML-GN steps: n=0 +16.57 (fail 148) n=1 +4.53 (fail 48) n=2 +1.08 (fail 5) n=3 +0.65 (fail 0)

@@ -1,0 +1,4 @@
+SNR  0: |score - beam form| 3.3e-16  |score - FD| 1.6e-09 (rel) | iid-SML/CRB_X worst 2.17 dB mean 0.84 | PDML/CRB_X worst 4.19 mean 1.90 | iid-Fisher^-1/CRB_X worst 2.31
+SNR 10: |score - beam form| 1.5e-14  |score - FD| 6.1e-09 (rel) | iid-SML/CRB_X worst 0.51 dB mean 0.22 | PDML/CRB_X worst 1.49 mean 0.57 | iid-Fisher^-1/CRB_X worst 0.56
+SNR 20: |score - beam form| 6.7e-14  |score - FD| 3.1e-09 (rel) | iid-SML/CRB_X worst 0.06 dB mean 0.03 | PDML/CRB_X worst 0.21 mean 0.08 | iid-Fisher^-1/CRB_X worst 0.08
+SNR 30: |score - beam form| 2.1e-13  |score - FD| 1.2e-06 (rel) | iid-SML/CRB_X worst 0.01 dB mean 0.00 | PDML/CRB_X worst 0.02 mean 0.01 | iid-Fisher^-1/CRB_X worst 0.01

@@ -1,0 +1,42 @@
+=== SNR=10 dB, T=1000, trials=600 (27s) fails=0  median empirical/theory var of SOBI output = 0.971
+  RMSE/sqrt(CRB_X) per angle  [8 angles]       | mean over angles of 10log10(MSE/CRB_X)
+    joint_wls: MC  [0.985 0.977 0.981 1.054 1.021 0.988 1.035 0.997] |   0.04 dB   theory(sandwich)   0.00 dB
+    group_wls: MC  [1.013 1.001 0.994 1.119 1.023 0.991 1.036 0.999] |   0.18 dB   theory(sandwich)   0.11 dB
+   group_pnls: MC  [1.44  1.384 1.091 2.056 1.046 1.012 1.063 1.02 ] |   1.78 dB   theory(sandwich)   1.82 dB
+    group_nls: MC  [2.11  2.198 1.947 1.27  1.365 1.471 1.431 1.382] |   4.15 dB   theory(sandwich)   4.25 dB
+  bounds: CRB_SOBI/CRB_X mean 0.000 dB, CRB_sep/CRB_X mean 0.114 dB, max 0.439 dB
+=== SNR=10 dB, T=200, trials=500 (28s) fails=0  median empirical/theory var of SOBI output = 0.981
+  RMSE/sqrt(CRB_X) per angle  [8 angles]       | mean over angles of 10log10(MSE/CRB_X)
+    joint_wls: MC  [1.095 1.094 1.001 0.989 1.023 1.044 1.036 1.023] |   0.32 dB   theory(sandwich)   0.00 dB
+    group_wls: MC  [1.088 1.089 0.998 1.03  1.021 1.046 1.034 1.021] |   0.35 dB   theory(sandwich)   0.11 dB
+   group_pnls: MC  [1.718 1.704 1.088 2.017 1.051 1.067 1.085 1.022] |   2.26 dB   theory(sandwich)   1.82 dB
+    group_nls: MC  [2.849 2.934 2.064 1.184 1.305 1.535 1.474 1.452] |   4.86 dB   theory(sandwich)   4.25 dB
+  bounds: CRB_SOBI/CRB_X mean 0.000 dB, CRB_sep/CRB_X mean 0.114 dB, max 0.439 dB
+=== SNR=10 dB, T=5000, trials=400 (20s) fails=0  median empirical/theory var of SOBI output = 0.982
+  RMSE/sqrt(CRB_X) per angle  [8 angles]       | mean over angles of 10log10(MSE/CRB_X)
+    joint_wls: MC  [0.991 0.998 1.027 1.012 1.035 1.026 1.013 1.037] |   0.15 dB   theory(sandwich)   0.00 dB
+    group_wls: MC  [1.029 1.032 1.044 1.039 1.039 1.028 1.02  1.035] |   0.28 dB   theory(sandwich)   0.11 dB
+   group_pnls: MC  [1.477 1.423 1.133 2.03  1.075 1.054 1.054 1.037] |   1.94 dB   theory(sandwich)   1.82 dB
+    group_nls: MC  [2.241 2.363 2.105 1.237 1.339 1.434 1.426 1.436] |   4.34 dB   theory(sandwich)   4.25 dB
+  bounds: CRB_SOBI/CRB_X mean 0.000 dB, CRB_sep/CRB_X mean 0.114 dB, max 0.439 dB
+=== SNR=0 dB, T=1000, trials=500 (29s) fails=0  median empirical/theory var of SOBI output = 1.003
+  RMSE/sqrt(CRB_X) per angle  [8 angles]       | mean over angles of 10log10(MSE/CRB_X)
+    joint_wls: MC  [1.11  1.126 1.039 1.001 1.    0.996 1.014 1.029] |   0.33 dB   theory(sandwich)   0.02 dB
+    group_wls: MC  [1.172 1.186 1.053 1.034 1.001 0.997 1.021 1.031] |   0.50 dB   theory(sandwich)   0.09 dB
+   group_pnls: MC  [2.397 2.388 1.244 3.962 1.138 1.095 1.227 1.085] |   4.18 dB   theory(sandwich)   3.87 dB
+    group_nls: MC  [1.392 1.434 1.164 1.05  1.004 1.042 1.034 1.063] |   1.12 dB   theory(sandwich)   0.67 dB
+  bounds: CRB_SOBI/CRB_X mean 0.023 dB, CRB_sep/CRB_X mean 0.092 dB, max 0.201 dB
+=== SNR=20 dB, T=1000, trials=500 (22s) fails=0  median empirical/theory var of SOBI output = 0.997
+  RMSE/sqrt(CRB_X) per angle  [8 angles]       | mean over angles of 10log10(MSE/CRB_X)
+    joint_wls: MC  [0.987 0.99  0.976 1.027 0.967 0.978 0.988 1.035] |  -0.06 dB   theory(sandwich)   0.00 dB
+    group_wls: MC  [0.993 0.996 0.981 1.038 0.966 0.976 0.987 1.036] |  -0.03 dB   theory(sandwich)   0.06 dB
+   group_pnls: MC  [1.121 1.118 1.019 1.211 0.968 0.98  0.991 1.039] |   0.45 dB   theory(sandwich)   0.42 dB
+    group_nls: MC  [5.237 5.652 5.898 2.016 3.291 3.573 3.664 3.246] |  11.73 dB   theory(sandwich)  11.71 dB
+  bounds: CRB_SOBI/CRB_X mean 0.000 dB, CRB_sep/CRB_X mean 0.056 dB, max 0.186 dB
+=== SNR=30 dB, T=1000, trials=400 (18s) fails=0  median empirical/theory var of SOBI output = 0.968
+  RMSE/sqrt(CRB_X) per angle  [8 angles]       | mean over angles of 10log10(MSE/CRB_X)
+    joint_wls: MC  [1.008 0.998 0.997 1.002 1.004 1.01  0.986 1.048] |   0.06 dB   theory(sandwich)  -0.00 dB
+    group_wls: MC  [1.011 1.    0.998 1.006 1.005 1.011 0.987 1.048] |   0.07 dB   theory(sandwich)   0.01 dB
+   group_pnls: MC  [1.026 1.016 1.004 1.024 1.005 1.012 0.99  1.049] |   0.13 dB   theory(sandwich)   0.05 dB
+    group_nls: MC  [14.695 15.924 17.279  5.628  9.444 10.677 10.85   9.591] |  20.94 dB   theory(sandwich)  21.19 dB
+  bounds: CRB_SOBI/CRB_X mean 0.000 dB, CRB_sep/CRB_X mean 0.008 dB, max 0.025 dB

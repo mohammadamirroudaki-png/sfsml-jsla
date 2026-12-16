@@ -1,0 +1,2 @@
+normalised criterion (as in e1b): 1789 cases, max err 1.51e-01 rad
+absolute-gain criterion        : 831 cases, max err 1.59e-13 rad

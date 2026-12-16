@@ -1,0 +1,5 @@
+SNR  0 dB: mp +3.3 | mp_noleak +1.7 | pdml +1.9
+SNR 10 dB: mp +5.1 | mp_noleak +0.1 | pdml +0.3
+SNR 20 dB: mp +12.8 | mp_noleak -0.7 | pdml -0.6
+SNR 30 dB: mp +21.3 | mp_noleak -0.3 | pdml +0.2
+7 s

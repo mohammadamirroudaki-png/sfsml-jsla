@@ -1,0 +1,10 @@
+(A) complex rho = (0.7 e^{j0.6}, 0.6 e^{-j0.9}), Delta=6 deg, L=1 (Hermitian-part AMUSE)
+  SNR= 0: rel CRB increase AMUSE vs X (max) = 7.03e-01 | in-subspace inefficiency (pred vs SOBI) = 6.88e-01 | eig(gap, scaled) in [-4.7e-09, 1.6e-01] | rhoCols 3e-10 (5s)
+  SNR=10: rel CRB increase AMUSE vs X (max) = 3.53e-01 | in-subspace inefficiency (pred vs SOBI) = 3.53e-01 | eig(gap, scaled) in [-2.0e-08, 2.0e-02] | rhoCols 5e-10 (5s)
+  SNR=20: rel CRB increase AMUSE vs X (max) = 9.98e-02 | in-subspace inefficiency (pred vs SOBI) = 9.98e-02 | eig(gap, scaled) in [-1.4e-07, 2.1e-03] | rhoCols 1e-09 (5s)
+  SNR=30: rel CRB increase AMUSE vs X (max) = 1.27e-02 | in-subspace inefficiency (pred vs SOBI) = 1.27e-02 | eig(gap, scaled) in [-3.8e-06, 2.1e-04] | rhoCols 1e-08 (4s)
+(B) K=3 groups, real rho = (0.7,-0.3,0.2), centers (-6,0,6) deg, AMUSE
+  SNR= 0: theta-FIM rel diff (SOBI-FD vs closed form J_r(1)-J_SN(Xi1-Xi0)) = 7.2e-11 | rel CRB increase vs X (max over 12 angles) = 1.08e-02 | eps_SN = 2.14e-02 (8s)
+  SNR=10: theta-FIM rel diff (SOBI-FD vs closed form J_r(1)-J_SN(Xi1-Xi0)) = 2.3e-11 | rel CRB increase vs X (max over 12 angles) = 1.77e-04 | eps_SN = 3.12e-04 (8s)
+  SNR=20: theta-FIM rel diff (SOBI-FD vs closed form J_r(1)-J_SN(Xi1-Xi0)) = 1.7e-11 | rel CRB increase vs X (max over 12 angles) = 1.94e-06 | eps_SN = 3.27e-06 (7s)
+  SNR=30: theta-FIM rel diff (SOBI-FD vs closed form J_r(1)-J_SN(Xi1-Xi0)) = 2.1e-10 | rel CRB increase vs X (max over 12 angles) = 2.00e-08 | eps_SN = 3.29e-08 (7s)

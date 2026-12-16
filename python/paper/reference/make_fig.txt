@@ -1,0 +1,11 @@
+nominal: SNR [-5, 0, 5, 10, 15, 20, 25, 30]
+ order correct % [ 85.   99.2 100.  100.  100.  100.  100.  100. ]
+ failures among correct-order % [2.9 0.8 0.  0.  0.  0.  0.  0. ]
+ proposed/SML-theory dB [ 2.96  2.21  1.07  0.5  -0.18  0.11  1.01  0.  ]
+ SML(true)/SML-theory dB [ 1.5   1.76  1.06  0.5  -0.18  0.11  1.01  0.  ]
+ SML-theory/CRB_X dB [1.87 1.39 0.82 0.36 0.13 0.04 0.01 0.  ]
+ pencil/SML-theory dB [ 9.7  4.   2.9  5.5  9.3 12.1 18.9 23.2]  FBSS/SML-theory dB [27.3 32.6 37.  41.6 45.8 50.3 55.  59.3]
+rand  0 dB: order correct (both groups) 60.4% | among them: failure 6.2%, better than truth-SML 0.0% | median-over-geometries norm. MSE: proposed 4.34, SML(true) 3.79, pencil 12.21 dB | outliers: pencil 36%, FBSS 99%
+rand 10 dB: order correct (both groups) 82.1% | among them: failure 0.5%, better than truth-SML 3.0% | median-over-geometries norm. MSE: proposed 8.40, SML(true) 6.06, pencil 16.28 dB | outliers: pencil 54%, FBSS 100%
+rand 20 dB: order correct (both groups) 93.8% | among them: failure 0.4%, better than truth-SML 1.8% | median-over-geometries norm. MSE: proposed 7.72, SML(true) 7.44, pencil 24.23 dB | outliers: pencil 83%, FBSS 100%
+rand 30 dB: order correct (both groups) 98.3% | among them: failure 0.0%, better than truth-SML 0.8% | median-over-geometries norm. MSE: proposed 6.88, SML(true) 6.88, pencil 32.92 dB | outliers: pencil 100%, FBSS 100%

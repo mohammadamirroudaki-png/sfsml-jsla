@@ -1,0 +1,47 @@
+check SNR  0: iid-SML/CRB_X worst 2.17 mean 0.84 (ref 2.17/0.84, 0.51/0.22, 0.06/0.03, 0.01/0.00)
+check SNR 10: iid-SML/CRB_X worst 0.51 mean 0.22 (ref 2.17/0.84, 0.51/0.22, 0.06/0.03, 0.01/0.00)
+check SNR 20: iid-SML/CRB_X worst 0.06 mean 0.03 (ref 2.17/0.84, 0.51/0.22, 0.06/0.03, 0.01/0.00)
+check SNR 30: iid-SML/CRB_X worst 0.01 mean 0.00 (ref 2.17/0.84, 0.51/0.22, 0.06/0.03, 0.01/0.00)
+nominal SNR  0: unstructured/structured CRB per angle 32.8..66.6 dB, mean 51.1
+nominal SNR 10: unstructured/structured CRB per angle 32.8..65.8 dB, mean 50.4
+nominal SNR 20: unstructured/structured CRB per angle 32.7..65.5 dB, mean 50.1
+nominal SNR 30: unstructured/structured CRB per angle 32.7..65.5 dB, mean 50.1
+nominal high-SNR gap per angle (dB): [54.9 65.5 33.7 42.8 65.2 55.2 51.  32.7]
+random SNR  0: median 40.6 dB, 10% 27.1, 90% 51.5, min 11.2
+random SNR 10: median 40.1 dB, 10% 27.0, 90% 50.7, min 11.2
+random SNR 20: median 40.0 dB, 10% 27.0, 90% 50.6, min 11.2
+random SNR 30: median 40.0 dB, 10% 27.0, 90% 50.5, min 11.2
+Monte Carlo: 32 settings x 400 runs in 199 s
+A  -5 dB: Alg1 fail 22.5% MSE +4.12 | SML(true) +1.04 | MODE >1deg 100% | t_alg1 3.3 ms
+A   0 dB: Alg1 fail 1.5% MSE +1.16 | SML(true) +0.62 | MODE >1deg 100% | t_alg1 2.8 ms
+A   5 dB: Alg1 fail 0.0% MSE +0.38 | SML(true) +0.25 | MODE >1deg 100% | t_alg1 2.7 ms
+A  10 dB: Alg1 fail 0.2% MSE +0.35 | SML(true) +0.38 | MODE >1deg 100% | t_alg1 2.7 ms
+A  15 dB: Alg1 fail 0.0% MSE +0.23 | SML(true) +0.23 | MODE >1deg 100% | t_alg1 2.7 ms
+A  20 dB: Alg1 fail 0.5% MSE +0.08 | SML(true) +0.07 | MODE >1deg 100% | t_alg1 2.7 ms
+A  25 dB: Alg1 fail 0.0% MSE +0.20 | SML(true) +0.20 | MODE >1deg 100% | t_alg1 2.7 ms
+A  30 dB: Alg1 fail 0.0% MSE +0.13 | SML(true) +0.13 | MODE >1deg 100% | t_alg1 2.8 ms
+B  1 deg: Alg1 fail 0.0% MSE -0.04 | MODE +21.05 | MODE start fail 87.2% MSE +0.35 | unstr. theory +20.07
+B  2 deg: Alg1 fail 0.0% MSE -0.09 | MODE +14.00 | MODE start fail 1.2% MSE +0.09 | unstr. theory +13.90
+B  3 deg: Alg1 fail 0.0% MSE -0.03 | MODE +10.48 | MODE start fail 0.0% MSE +0.00 | unstr. theory +10.43
+B  4 deg: Alg1 fail 0.0% MSE +0.06 | MODE +8.08 | MODE start fail 0.0% MSE +0.06 | unstr. theory +7.99
+B  6 deg: Alg1 fail 0.0% MSE -0.23 | MODE +4.45 | MODE start fail 0.0% MSE -0.23 | unstr. theory +4.53
+B  8 deg: Alg1 fail 0.0% MSE +0.10 | MODE +2.28 | MODE start fail 0.0% MSE +0.10 | unstr. theory +2.17
+B 12 deg: Alg1 fail 0.0% MSE +0.11 | MODE +0.45 | MODE start fail 0.0% MSE +0.11 | unstr. theory +0.40
+C  1 deg: Alg1 fail 12.2% MSE -0.08 | MODE +20.66 | MODE start fail 86.5% MSE +1.39 | unstr. theory +19.99
+C  2 deg: Alg1 fail 12.8% MSE -0.01 | MODE +13.97 | MODE start fail 0.8% MSE +0.21 | unstr. theory +13.87
+C  3 deg: Alg1 fail 19.2% MSE +0.07 | MODE +10.29 | MODE start fail 0.0% MSE +0.05 | unstr. theory +10.41
+C  4 deg: Alg1 fail 29.8% MSE -0.06 | MODE +7.99 | MODE start fail 0.0% MSE +0.08 | unstr. theory +7.98
+C  6 deg: Alg1 fail 50.2% MSE +0.02 | MODE +4.65 | MODE start fail 0.0% MSE +0.14 | unstr. theory +4.53
+C  8 deg: Alg1 fail 61.8% MSE -0.13 | MODE +2.09 | MODE start fail 0.0% MSE +0.01 | unstr. theory +2.17
+C 12 deg: Alg1 fail 69.8% MSE +0.02 | MODE +0.56 | MODE start fail 0.0% MSE +0.10 | unstr. theory +0.40
+D QPSK 10 dB: Alg1 fail 0.2% MSE +0.05 | SML(true) +0.04 | same 93.8%
+D QPSK 20 dB: Alg1 fail 0.0% MSE +0.22 | SML(true) +0.22 | same 99.8%
+D QPSK 30 dB: Alg1 fail 0.2% MSE -0.17 | SML(true) -0.17 | same 99.5%
+E rho2 -0.30: Alg1 fail 0.0% MSE -0.01 | SML(true) -0.01
+E rho2 +0.20: Alg1 fail 1.5% MSE +0.09 | SML(true) +0.10
+E rho2 +0.40: Alg1 fail 15.2% MSE +0.15 | SML(true) +0.21
+E rho2 +0.50: Alg1 fail 30.2% MSE +0.01 | SML(true) -0.05
+E rho2 +0.60: Alg1 fail 68.0% MSE -0.26 | SML(true) -0.04
+E rho2 +0.65: Alg1 fail 89.0% MSE -1.14 | SML(true) +0.14
+E rho2 +0.70: Alg1 fail 98.8% MSE -0.40 | SML(true) -0.16
+wrote /tmp/smoke/ind/out12B/fig_struct.pdf

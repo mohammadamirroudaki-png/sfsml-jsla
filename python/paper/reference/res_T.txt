@@ -1,0 +1,8 @@
+SNR 10 T  200: n 400 | MSE/iid-SML theory (mean dB): PDML start +1.55 | 1 step +1.29 | 2 steps +1.23 | converged +1.15 | SML(truth) +0.74 | converged==SML 99.0%
+SNR 10 T  500: n 400 | MSE/iid-SML theory (mean dB): PDML start +0.55 | 1 step +0.18 | 2 steps +0.14 | converged +0.14 | SML(truth) +0.14 | converged==SML 100.0%
+SNR 10 T 1000: n 400 | MSE/iid-SML theory (mean dB): PDML start +0.35 | 1 step -0.03 | 2 steps -0.06 | converged -0.06 | SML(truth) -0.06 | converged==SML 100.0%
+SNR 10 T 2000: n 400 | MSE/iid-SML theory (mean dB): PDML start +0.26 | 1 step -0.13 | 2 steps -0.13 | converged -0.13 | SML(truth) -0.13 | converged==SML 100.0%
+SNR 10 T 4000: n 400 | MSE/iid-SML theory (mean dB): PDML start +0.39 | 1 step +0.00 | 2 steps +0.00 | converged +0.00 | SML(truth) +0.00 | converged==SML 100.0%
+SNR 30 T  500: n 400 | MSE/iid-SML theory (mean dB): PDML start +0.15 | 1 step +0.14 | 2 steps +0.14 | converged +0.14 | SML(truth) +0.14 | converged==SML 100.0%
+SNR 30 T 2000: n 400 | MSE/iid-SML theory (mean dB): PDML start +0.10 | 1 step +0.09 | 2 steps +0.09 | converged +0.09 | SML(truth) +0.09 | converged==SML 100.0%
+SNR 40 T 1000: n 400 | MSE/iid-SML theory (mean dB): PDML start +0.06 | 1 step +0.06 | 2 steps +0.06 | converged +0.06 | SML(truth) +0.06 | converged==SML 100.0%

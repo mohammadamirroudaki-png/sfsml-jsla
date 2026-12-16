@@ -1,0 +1,11 @@
+(i)  ||D F D - blkdiag(Abar, diag(1/P^2), N-K)|| / ||F0||  vs SNR:
+   SNR  0 dB: rel. dev 6.40e-02 | lambda_min(DFD) 0.001
+   SNR 10 dB: rel. dev 7.01e-03 | lambda_min(DFD) 0.001
+   SNR 20 dB: rel. dev 7.45e-04 | lambda_min(DFD) 0.001
+   SNR 30 dB: rel. dev 1.05e-04 | lambda_min(DFD) 0.001
+   SNR 40 dB: rel. dev 2.55e-05 | lambda_min(DFD) 0.001
+(iii) ||D(Hess + F)D|| / ||Delta||_eta  for random Delta with block sizes (s2, s, 1):
+   SNR 10 dB: ratio 460.91
+   SNR 20 dB: ratio 214.60
+   SNR 30 dB: ratio 111.40
+   SNR 40 dB: ratio 350.95

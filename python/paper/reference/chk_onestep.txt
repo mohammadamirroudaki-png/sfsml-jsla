@@ -1,0 +1,5 @@
+SNR 10 dB: scaled start error median PDML 0.08 | MP 0.88   ;   scaled one-step remainder median PDML 0.0042 | MP 0.411
+SNR 20 dB: scaled start error median PDML 0.03 | MP 2.33   ;   scaled one-step remainder median PDML 0.0004 | MP 0.935
+SNR 30 dB: scaled start error median PDML 0.01 | MP 7.54   ;   scaled one-step remainder median PDML 0.0002 | MP 2.300
+SNR 40 dB: scaled start error median PDML 0.01 | MP 25.87   ;   scaled one-step remainder median PDML 0.0001 | MP 5.964
+SNR 50 dB: scaled start error median PDML 0.01 | MP 67.41   ;   scaled one-step remainder median PDML 0.0001 | MP 9.249

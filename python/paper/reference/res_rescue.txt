@@ -1,0 +1,8 @@
+SNR  0: n 480 | failure without rescue 12.1% -> with LR-triggered rescue 5.6% (converged: 2.9%) | better than truth-SML 6.0% | LR alarms 7.3%, rescued 34 | MSE median 0.47, 90% 7.21 dB
+        well-posed geometries (within-group sep >=1.5 deg, cross >=1 deg): 22 of 60 | failure 6.2% | MSE median 0.29, 90% 3.10 dB
+SNR 10: n 480 | failure without rescue 5.0% -> with LR-triggered rescue 1.5% (converged: 0.4%) | better than truth-SML 3.3% | LR alarms 4.0%, rescued 18 | MSE median -0.37, 90% 2.98 dB
+        well-posed geometries (within-group sep >=1.5 deg, cross >=1 deg): 22 of 60 | failure 0.6% | MSE median -0.08, 90% 1.11 dB
+SNR 20: n 480 | failure without rescue 3.3% -> with LR-triggered rescue 0.2% (converged: 0.2%) | better than truth-SML 1.7% | LR alarms 3.1%, rescued 15 | MSE median -0.49, 90% 1.39 dB
+        well-posed geometries (within-group sep >=1.5 deg, cross >=1 deg): 22 of 60 | failure 0.0% | MSE median -0.98, 90% 0.03 dB
+SNR 30: n 480 | failure without rescue 1.5% -> with LR-triggered rescue 0.2% (converged: 0.0%) | better than truth-SML 0.4% | LR alarms 1.2%, rescued 6 | MSE median -0.48, 90% 0.98 dB
+        well-posed geometries (within-group sep >=1.5 deg, cross >=1 deg): 22 of 60 | failure 0.0% | MSE median -0.37, 90% 0.93 dB

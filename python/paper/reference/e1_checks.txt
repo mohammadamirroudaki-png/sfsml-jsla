@@ -1,0 +1,8 @@
+E1 over 200 random geometries x 2 groups x ell in (1, 2, 4) (N=16):
+  noise-free fixed point, max |error| (deg)            : 6.14e-07
+  single-path lobe, one update from |du|<0.9/ell (deg) : 8.63e+00
+  Jacobian closed form vs finite diff (rel)            : 3.33e-03
+  |rho(GS) - rho(Jacobi)^2| (m=2)                      : 3.55e-15
+  cross-lobe coupling, simple nulls: closed vs FD (rel): 2.81e-08
+  cross-lobe coupling, double nulls: max |FD|          : 6.54e-07
+  error functionals D vs finite diff (rel)             : 2.13e-05

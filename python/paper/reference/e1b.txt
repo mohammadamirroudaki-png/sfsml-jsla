@@ -1,0 +1,3 @@
+fixed point: max err 1.1e-08 rad; err/(cond(G)*eps) max 30100.37
+single-path one-step: 1789 cases with cross-gain>1e-3, max err 8.63e+00 deg; 611 cases skipped (window steered to a null of the true path)
+Jacobian closed form vs Richardson FD (rel): 4.10e-05
