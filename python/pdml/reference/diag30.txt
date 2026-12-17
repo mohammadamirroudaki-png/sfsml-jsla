@@ -1,0 +1,3 @@
+SNR 30 T 1000: mean z^2 1.024 (median-based 0.963), max|z| 3.5, bias/std 0.048 | oracle S_-k: mean z^2 1.025, bias/std 0.048
+SNR 30 T 5000: mean z^2 1.047 (median-based 1.024), max|z| 4.4, bias/std 0.062 | oracle S_-k: mean z^2 1.047, bias/std 0.062
+SNR 40 T 1000: mean z^2 1.023 (median-based 0.964), max|z| 3.4, bias/std 0.047 | oracle S_-k: mean z^2 1.025, bias/std 0.048

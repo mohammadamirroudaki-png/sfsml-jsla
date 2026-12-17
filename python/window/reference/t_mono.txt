@@ -1,0 +1,2 @@
+nested E1 in E2, same-data model: violations of C(E2) >= C(E1): 5 / 300, worst rel. min-eig -1.109e-03
+independent-input model: violations: 47 / 300

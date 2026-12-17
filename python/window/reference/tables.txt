@@ -1,0 +1,48 @@
+direct-plain same-data     nominal   0.00 | median   0.00  p90   0.00  max   0.00 dB
+direct-plain indep l=1     nominal   0.00 | median   0.00  p90   0.00  max   0.00 dB
+direct-plain indep l=4     nominal   5.89 | median   5.65  p90   5.90  max   5.97 dB
+direct+deriv (any input)   nominal   5.62 | median   8.32  p90  13.91  max  18.11 dB
+oracle far known (Vc/C): median -4.88 dB
+Ns= 3 l= 1 NB=14 cov=16 plain  | same-data: nom   0.00 med   0.00 p90   0.00 | indep(l=1): nom   0.00 med   0.00 p90   0.00
+Ns= 3 l= 2 NB= 7 cov=15 plain  | same-data: nom  10.61 med  12.92 p90  17.24 | indep(l=1): nom  10.53 med  12.88 p90  17.28
+Ns= 3 l= 3 NB= 5 cov=15 plain  | same-data: nom  11.44 med  13.96 p90  18.70 | indep(l=1): nom  11.38 med  13.98 p90  18.72
+Ns= 4 l= 1 NB=13 cov=16 plain  | same-data: nom   0.05 med   0.02 p90   0.08 | indep(l=1): nom   0.06 med   0.05 p90   0.14
+Ns= 4 l= 2 NB= 7 cov=16 plain  | same-data: nom   4.68 med   4.99 p90   8.15 | indep(l=1): nom   4.19 med   4.93 p90   8.33
+Ns= 4 l= 3 NB= 5 cov=16 plain  | same-data: nom   4.10 med   4.82 p90   9.15 | indep(l=1): nom   3.56 med   4.93 p90   9.48
+Ns= 4 l= 4 NB= 4 cov=16 plain  | same-data: nom   8.64 med   8.30 p90  12.79 | indep(l=1): nom   9.20 med   8.85 p90  13.15
+Ns= 5 l= 1 NB=12 cov=16 plain  | same-data: nom   0.06 med   0.05 p90   0.14 | indep(l=1): nom   0.15 med   0.11 p90   0.21
+Ns= 5 l= 1 NB=12 cov=16 robust | same-data: nom   5.62 med   8.32 p90  13.91 | indep(l=1): nom   5.62 med   8.32 p90  13.91
+Ns= 5 l= 2 NB= 6 cov=15 plain  | same-data: nom   0.91 med   1.29 p90   2.59 | indep(l=1): nom   2.12 med   2.02 p90   4.22
+Ns= 5 l= 2 NB= 6 cov=15 robust | same-data: nom  31.17 med  32.53 p90  36.16 | indep(l=1): nom  31.17 med  32.53 p90  36.16
+Ns= 5 l= 3 NB= 4 cov=14 plain  | same-data: nom   6.74 med   5.59 p90   9.85 | indep(l=1): nom   7.43 med   6.47 p90  11.93
+Ns= 5 l= 3 NB= 4 cov=14 robust | same-data: nom  44.14 med  38.25 p90  44.55 | indep(l=1): nom  44.14 med  38.25 p90  44.55
+Ns= 6 l= 1 NB=11 cov=16 plain  | same-data: nom   0.15 med   0.09 p90   0.26 | indep(l=1): nom   0.24 med   0.20 p90   0.39
+Ns= 6 l= 1 NB=11 cov=16 robust | same-data: nom   5.80 med   8.45 p90  13.97 | indep(l=1): nom   5.80 med   8.45 p90  13.97
+Ns= 6 l= 2 NB= 6 cov=16 plain  | same-data: nom   0.87 med   0.80 p90   1.70 | indep(l=1): nom   1.06 med   0.80 p90   1.88
+Ns= 6 l= 2 NB= 6 cov=16 robust | same-data: nom  23.33 med  23.71 p90  27.32 | indep(l=1): nom  23.33 med  23.71 p90  27.32
+Ns= 6 l= 3 NB= 4 cov=15 plain  | same-data: nom   2.41 med   2.84 p90   5.65 | indep(l=1): nom   2.90 med   3.87 p90   7.02
+Ns= 6 l= 3 NB= 4 cov=15 robust | same-data: nom  22.55 med  24.92 p90  30.12 | indep(l=1): nom  22.55 med  24.92 p90  30.12
+Ns= 7 l= 1 NB=10 cov=16 plain  | same-data: nom   0.20 med   0.15 p90   0.39 | indep(l=1): nom   0.49 med   0.35 p90   0.55
+Ns= 7 l= 1 NB=10 cov=16 robust | same-data: nom   5.98 med   8.73 p90  14.39 | indep(l=1): nom   5.98 med   8.73 p90  14.39
+Ns= 7 l= 2 NB= 5 cov=15 plain  | same-data: nom   1.31 med   1.12 p90   2.46 | indep(l=1): nom   2.53 med   2.62 p90   4.77
+Ns= 7 l= 2 NB= 5 cov=15 robust | same-data: nom  18.64 med  18.76 p90  24.76 | indep(l=1): nom  18.64 med  18.76 p90  24.76
+Ns= 7 l= 3 NB= 4 cov=16 plain  | same-data: nom   1.76 med   1.13 p90   2.48 | indep(l=1): nom   4.16 med   1.72 p90   4.77
+Ns= 7 l= 3 NB= 4 cov=16 robust | same-data: nom  15.60 med  16.99 p90  21.57 | indep(l=1): nom  15.60 med  16.99 p90  21.57
+Ns= 8 l= 1 NB= 9 cov=16 plain  | same-data: nom   0.37 med   0.11 p90   0.46 | indep(l=1): nom   0.52 med   0.29 p90   1.01
+Ns= 8 l= 1 NB= 9 cov=16 robust | same-data: nom   6.24 med   8.85 p90  14.21 | indep(l=1): nom   6.24 med   8.85 p90  14.21
+Ns= 8 l= 2 NB= 5 cov=16 plain  | same-data: nom   0.88 med   0.37 p90   1.27 | indep(l=1): nom   2.01 med   0.82 p90   2.41
+Ns= 8 l= 2 NB= 5 cov=16 robust | same-data: nom   9.10 med  11.74 p90  17.00 | indep(l=1): nom   9.10 med  11.74 p90  17.00
+Ns= 9 l= 1 NB= 8 cov=16 plain  | same-data: nom   0.63 med   0.43 p90   1.26 | indep(l=1): nom   1.71 med   1.05 p90   1.68
+Ns= 9 l= 1 NB= 8 cov=16 robust | same-data: nom   6.71 med   9.46 p90  15.13 | indep(l=1): nom   6.71 med   9.46 p90  15.13
+Ns= 9 l= 2 NB= 4 cov=15 plain  | same-data: nom   2.52 med   1.84 p90   4.99 | indep(l=1): nom   4.16 med   4.22 p90   7.24
+Ns= 9 l= 2 NB= 4 cov=15 robust | same-data: nom  18.21 med  17.10 p90  25.07 | indep(l=1): nom  18.21 med  17.10 p90  25.07
+Ns=10 l= 1 NB= 7 cov=16 plain  | same-data: nom   1.07 med   0.67 p90   2.49 | indep(l=1): nom   4.01 med   1.99 p90   4.48
+Ns=10 l= 1 NB= 7 cov=16 robust | same-data: nom   7.02 med   9.68 p90  15.20 | indep(l=1): nom   7.02 med   9.68 p90  15.20
+Ns=10 l= 2 NB= 4 cov=16 plain  | same-data: nom   2.14 med   1.39 p90   4.65 | indep(l=1): nom   5.71 med   3.66 p90   6.58
+Ns=10 l= 2 NB= 4 cov=16 robust | same-data: nom   9.06 med  12.06 p90  18.22 | indep(l=1): nom   9.06 med  12.06 p90  18.22
+Ns=11 l= 1 NB= 6 cov=16 plain  | same-data: nom   1.29 med   1.33 p90   4.82 | indep(l=1): nom   3.49 med   2.61 p90   7.06
+Ns=11 l= 1 NB= 6 cov=16 robust | same-data: nom   7.08 med   9.98 p90  15.92 | indep(l=1): nom   7.08 med   9.98 p90  15.92
+Ns=12 l= 1 NB= 5 cov=16 plain  | same-data: nom   1.90 med   3.37 p90   8.57 | indep(l=1): nom   1.56 med   3.75 p90  10.78
+Ns=12 l= 1 NB= 5 cov=16 robust | same-data: nom   7.89 med  11.05 p90  17.33 | indep(l=1): nom   7.89 med  11.05 p90  17.33
+Ns=13 l= 1 NB= 4 cov=16 plain  | same-data: nom   8.50 med  10.82 p90  20.12 | indep(l=1): nom   8.47 med  10.84 p90  20.35
+Ns=13 l= 1 NB= 4 cov=16 robust | same-data: nom  11.93 med  15.29 p90  22.04 | indep(l=1): nom  11.93 med  15.29 p90  22.04

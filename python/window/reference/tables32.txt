@@ -1,0 +1,27 @@
+N=32: oracle gain Vc/C (dB): [-0.81 -0.  ]  far CRB std (deg): [0.0071 0.008 ]
+NB= 4 Ns= 8 l= 8 non-overlap | nominal   4.56 | median   6.00  p90  15.50 dB
+NB= 4 Ns=11 l= 7             | nominal   1.91 | median   3.60  p90  14.55 dB
+NB= 4 Ns=14 l= 6             | nominal   2.45 | median   4.02  p90  15.79 dB
+NB= 4 Ns=17 l= 5             | nominal   8.71 | median   8.09  p90  22.52 dB
+NB= 4 Ns=20 l= 4             | nominal  13.91 | median  11.32  p90  21.35 dB
+NB= 4 Ns=23 l= 3             | nominal  17.54 | median  15.36  p90  26.95 dB
+NB= 4 Ns=26 l= 2             | nominal  13.74 | median  13.84  p90  24.80 dB
+NB= 4 Ns=29 l= 1             | nominal  55.10 | median  32.22  p90  47.10 dB
+NB= 5 Ns= 8 l= 6             | nominal   2.07 | median   3.34  p90   8.41 dB
+NB= 5 Ns=12 l= 5             | nominal   1.81 | median   3.29  p90   9.21 dB
+NB= 5 Ns=16 l= 4             | nominal   4.20 | median   4.67  p90   8.41 dB
+NB= 5 Ns=20 l= 3             | nominal   9.24 | median   8.06  p90  16.24 dB
+NB= 5 Ns=24 l= 2             | nominal  13.38 | median  11.68  p90  19.51 dB
+NB= 5 Ns=28 l= 1             | nominal  20.24 | median  20.37  p90  31.28 dB
+NB= 6 Ns= 7 l= 5             | nominal   2.05 | median   2.21  p90   3.35 dB
+NB= 6 Ns=12 l= 4             | nominal   1.68 | median   2.23  p90   3.84 dB
+NB= 6 Ns=17 l= 3             | nominal   5.72 | median   5.22  p90   7.65 dB
+NB= 6 Ns=22 l= 2             | nominal  12.28 | median   9.84  p90  15.86 dB
+NB= 6 Ns=27 l= 1             | nominal  14.52 | median  15.25  p90  25.94 dB
+NB= 8 Ns= 4 l= 4 non-overlap | nominal  11.59 | median  10.93  p90  12.02 dB
+NB= 8 Ns=11 l= 3             | nominal   0.80 | median   1.24  p90   1.87 dB
+NB= 8 Ns=18 l= 2             | nominal   6.21 | median   5.59  p90   8.40 dB
+NB= 8 Ns=25 l= 1             | nominal  12.04 | median  10.97  p90  19.33 dB
+NB=10 Ns= 5 l= 3             | nominal   5.99 | median   5.61  p90   6.31 dB
+NB=10 Ns=14 l= 2             | nominal   1.18 | median   1.86  p90   3.76 dB
+NB=10 Ns=23 l= 1             | nominal  12.26 | median   9.70  p90  16.39 dB

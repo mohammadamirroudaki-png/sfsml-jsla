@@ -1,0 +1,20 @@
+--- main (Delta=6): kappa_max=5.047, max[G^-1]_kk=0.0878, lambda_B=7.374
+  tol 0.1 dB: required SNR  exact  23.31 | cert c3  23.32 | cert c1  23.39 | closed-form scalar  25.06 | first-order  23.36 dB
+  tol 0.5 dB: required SNR  exact  15.91 | cert c3  15.94 | cert c1  16.02 | closed-form scalar  17.87 | first-order  16.17 dB
+  tol 1.0 dB: required SNR  exact  12.35 | cert c3  12.40 | cert c1  12.50 | closed-form scalar  14.61 | first-order  12.90 dB
+--- Delta=12: kappa_max=0.352, max[G^-1]_kk=0.0653, lambda_B=2.022
+  tol 0.1 dB: required SNR  exact  11.29 | cert c3  11.34 | cert c1  12.21 | closed-form scalar  19.53 | first-order  11.79 dB
+  tol 0.5 dB: required SNR  exact   1.26 | cert c3   1.70 | cert c1   3.60 | closed-form scalar  12.35 | first-order   4.60 dB
+  tol 1.0 dB: required SNR  exact  -4.33 | cert c3  -3.24 | cert c1  -0.93 | closed-form scalar   9.10 | first-order   1.33 dB
+--- Delta=3: kappa_max=59.384, max[G^-1]_kk=0.0680, lambda_B=68.430
+  tol 0.1 dB: required SNR  exact  34.05 | cert c3  34.05 | cert c1  34.05 | closed-form scalar  34.68 | first-order  34.06 dB
+  tol 0.5 dB: required SNR  exact  26.79 | cert c3  26.79 | cert c1  26.80 | closed-form scalar  27.49 | first-order  26.87 dB
+  tol 1.0 dB: required SNR  exact  23.43 | cert c3  23.43 | cert c1  23.44 | closed-form scalar  24.23 | first-order  23.60 dB
+--- Doppler: kappa_max=6.182, max[G^-1]_kk=0.0878, lambda_B=8.827
+  tol 0.1 dB: required SNR  exact  24.19 | cert c3  24.20 | cert c1  24.26 | closed-form scalar  25.83 | first-order  24.24 dB
+  tol 0.5 dB: required SNR  exact  16.80 | cert c3  16.83 | cert c1  16.89 | closed-form scalar  18.64 | first-order  17.05 dB
+  tol 1.0 dB: required SNR  exact  13.24 | cert c3  13.30 | cert c1  13.38 | closed-form scalar  15.38 | first-order  13.78 dB
+--- K=3: kappa_max=21.392, max[G^-1]_kk=0.1359, lambda_B=23.750
+  tol 0.1 dB: required SNR  exact  29.62 | cert c3  29.62 | cert c1  29.64 | closed-form scalar  30.11 | first-order  29.63 dB
+  tol 0.5 dB: required SNR  exact  22.38 | cert c3  22.39 | cert c1  22.41 | closed-form scalar  22.92 | first-order  22.44 dB
+  tol 1.0 dB: required SNR  exact  19.05 | cert c3  19.06 | cert c1  19.08 | closed-form scalar  19.66 | first-order  19.17 dB

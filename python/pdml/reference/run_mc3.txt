@@ -1,0 +1,12 @@
+SOBI-L3    SNR= 10 T= 1000 n=600 sobi3      | PDML MC   0.48 dB  theory   0.57 dB  (MC/theory 0.980) | plain DML MC   5.36 dB | noise-sub var ratio [1.002 1.005]
+rho2=.68   SNR= 10 T= 1000 n=600 amuse      | PDML MC   0.46 dB  theory   0.27 dB  (MC/theory 1.049) | plain DML MC  44.23 dB | noise-sub var ratio [0.986 1.025]
+Dop-herm   SNR= 10 T= 1000 n=600 amuse      | PDML MC   0.66 dB  theory   0.55 dB  (MC/theory 1.025) | plain DML MC  14.26 dB | noise-sub var ratio [1.007 1.016]
+Dop-H+aH   SNR= 10 T= 1000 n=600 both       | PDML MC   0.78 dB  theory   0.55 dB  (MC/theory 1.057) | plain DML MC   5.44 dB | noise-sub var ratio [1.001 1.002]
+plain-wht  SNR= 10 T= 1000 n=600 plainwhite | PDML MC   0.78 dB  theory   0.57 dB  (MC/theory 1.051) | plain DML MC   4.98 dB | noise-sub var ratio [1.009 1.018]
+   predicted inflation for plain whitening (per group): [1. 1.]  -> mean 0.00 dB
+SOBI-L3    SNR= 20 T= 1000 n=600 sobi3      | PDML MC  -0.11 dB  theory   0.08 dB  (MC/theory 0.957) | plain DML MC  13.89 dB | noise-sub var ratio [1.001 1.006]
+rho2=.68   SNR= 20 T= 1000 n=600 amuse      | PDML MC   0.20 dB  theory   0.04 dB  (MC/theory 1.041) | plain DML MC  46.64 dB | noise-sub var ratio [0.986 1.029]
+Dop-herm   SNR= 20 T= 1000 n=600 amuse      | PDML MC   0.07 dB  theory   0.08 dB  (MC/theory 0.998) | plain DML MC  23.40 dB | noise-sub var ratio [1.007 1.018]
+Dop-H+aH   SNR= 20 T= 1000 n=600 both       | PDML MC   0.20 dB  theory   0.08 dB  (MC/theory 1.031) | plain DML MC  13.85 dB | noise-sub var ratio [1.001 1.002]
+plain-wht  SNR= 20 T= 1000 n=600 plainwhite | PDML MC   0.20 dB  theory   0.08 dB  (MC/theory 1.030) | plain DML MC  13.29 dB | noise-sub var ratio [1.    1.011]
+   predicted inflation for plain whitening (per group): [1. 1.]  -> mean 0.00 dB

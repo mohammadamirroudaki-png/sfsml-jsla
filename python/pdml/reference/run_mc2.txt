@@ -1,0 +1,3 @@
+main       SNR=  0 T= 1000 n=400 amuse      | PDML MC   3.12 dB  theory   1.90 dB  (MC/theory 1.412) | plain DML MC   1.41 dB | noise-sub var ratio [0.994 1.016]
+main-2k    SNR= 20 T= 1000 n=2000 amuse      | PDML MC   0.16 dB  theory   0.08 dB  (MC/theory 1.021) | plain DML MC  13.43 dB | noise-sub var ratio [1.009 1.006]
+main-T5k   SNR= 20 T= 5000 n=600 amuse      | PDML MC   0.25 dB  theory   0.08 dB  (MC/theory 1.042) | plain DML MC  13.23 dB | noise-sub var ratio [1.002 0.991]

@@ -1,0 +1,13 @@
+V1 beamspace = full space with S^perp as nuisance: max rel. error 2.9e-15 (200 random cases)
+V2a full column rank for random windows, all (Ns,l): True
+V2b exact-null windows: max |B^H a(theta_f)| = 1.3e-15 ;  V2c double nulls: max |B^H a'(theta_f)| = 7.3e-14
+V2d l=1: S^perp = span{v(z_j)} over the window zeros: max projector error 1.3e-14
+V2e nesting S_{l'} in S_l for l | l': max residual 2.9e-15
+V3a direct injection with joint-PDML far input == joint PDML (near angles): max |diff| 4.2e-08 deg (20 noisy cases)
+V3b whitened beamspace PDML == full-space PDML with S^perp nuisance: max |diff| 4.9e-09 deg
+V4 direct       analytic first-order map vs numerical Jacobian of the nonlinear estimator: rel. error 2.5e-07
+V4 window(8,2)  analytic first-order map vs numerical Jacobian of the nonlinear estimator: rel. error 1.9e-07
+V4 window(12,1) analytic first-order map vs numerical Jacobian of the nonlinear estimator: rel. error 2.9e-07
+V5 Schur identity Vc + K C_ff K^T = C_cc: rel. error 5.0e-16
+V6 Gauss-Markov: (Gw-Gj) Gj^T = 0 -> 3.7e-14 ;  Sigma_W - C_cc = (s2/2)(Gw-Gj)(Gw-Gj)^T -> rel. error 6.0e-14
+V7 single-path non-overlap closed form (N^2-1)/(N^2-Ns^2): max abs error 2.4e-15

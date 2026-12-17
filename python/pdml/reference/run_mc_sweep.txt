@@ -1,0 +1,11 @@
+main             SNR=0 T=1000 n=1000 | PDML mean: theory   1.90 MC   3.21 dB | worst angle: theory   4.19 MC   3.81 dB | MC/theory 1.421 | plain DML MC   1.30 dB | 9s
+main             SNR=5 T=1000 n=1000 | PDML mean: theory   1.17 MC   1.44 dB | worst angle: theory   2.87 MC   2.56 dB | MC/theory 1.072 | plain DML MC   2.40 dB | 12s
+main             SNR=10 T=1000 n=1000 | PDML mean: theory   0.57 MC   0.67 dB | worst angle: theory   1.49 MC   1.22 dB | MC/theory 1.025 | plain DML MC   4.87 dB | 15s
+main             SNR=15 T=1000 n=1000 | PDML mean: theory   0.22 MC   0.27 dB | worst angle: theory   0.60 MC   0.55 dB | MC/theory 1.012 | plain DML MC   8.42 dB | 8s
+main             SNR=20 T=1000 n=1000 | PDML mean: theory   0.08 MC   0.06 dB | worst angle: theory   0.21 MC   0.68 dB | MC/theory 0.996 | plain DML MC  13.22 dB | 7s
+main             SNR=25 T=1000 n=1000 | PDML mean: theory   0.02 MC   0.15 dB | worst angle: theory   0.07 MC   0.28 dB | MC/theory 1.029 | plain DML MC  18.22 dB | 8s
+main             SNR=30 T=1000 n=1000 | PDML mean: theory   0.01 MC   0.26 dB | worst angle: theory   0.02 MC   0.74 dB | MC/theory 1.064 | plain DML MC  23.16 dB | 6s
+main T=5000      SNR=0 T=5000 n=500 | PDML mean: theory   1.90 MC   1.97 dB | worst angle: theory   4.19 MC   3.90 dB | MC/theory 1.019 | plain DML MC   0.91 dB | 6s
+main T=5000      SNR=5 T=5000 n=500 | PDML mean: theory   1.17 MC   1.10 dB | worst angle: theory   2.87 MC   3.13 dB | MC/theory 0.984 | plain DML MC   2.06 dB | 6s
+K=3 (n=2000)     SNR=20 T=1000 n=2000 | PDML mean: theory   0.25 MC   0.36 dB | worst angle: theory   0.82 MC   0.80 dB | MC/theory 1.026 | plain DML MC  21.56 dB | 33s
+Delta=3 (n=2000) SNR=20 T=1000 n=2000 | PDML mean: theory   0.43 MC   0.53 dB | worst angle: theory   1.89 MC   2.01 dB | MC/theory 1.024 | plain DML MC   9.49 dB | 12s

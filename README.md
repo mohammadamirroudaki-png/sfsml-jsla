@@ -18,6 +18,8 @@ steps, one SML step.
 | [`python/paper/`](python/paper) | the Python code that produced the paper's numbers |
 | [`python/independent/`](python/independent) | a second, independent Python implementation (Fig. 2, Tables S6–S10) |
 | [`python/sobi_info/`](python/sobi_info) | Fisher-information analysis of SOBI (Section III, Figs. S1–S5) |
+| [`python/pdml/`](python/pdml) | theory and Monte Carlo of projected deterministic ML after SOBI (Section IV, Tables S1–S4) |
+| [`python/window/`](python/window) | far-path removal by windows and beams (Section S-VI, Tables S14–S17) |
 
 Each folder has a README with the commands and run times.
 
@@ -57,7 +59,10 @@ cd matlab/doa_sml; test_all
 | Section III theorems | `python/sobi_info/code/val*.py`, `thm*.py`, `kappa_check.py` | — |
 | Figs. S1–S5 | `python/sobi_info` | identical when drawn from the original result files (`results_original/`). Re-computing the results reproduces Figs. S2 and S5 pixel for pixel and Figs. S1, S3 and S4 except points at the level of floating-point round-off (relative values of 1e-10 and below, e.g. the 30 and 35 dB points of the lag-truncation curve in Fig. S1) |
 | Fig. S6 | `python/paper/make_fig_loss.py` | identical |
-| Tables S1–S4 (checks of the PDML theory, Monte Carlo/theory, SNR thresholds, operation counts) | not included in this release | |
+| Table S1 | `python/pdml` (`run_theory.py`, `run_prop1.py`, `check_cross.py`, `run_final_A.py`, `run_final_B.py`, `diag30.py`, `run_mc3.py`) | identical in its substantive rows; the rows that report round-off errors (1e-15 to 1e-12) agree in order of magnitude |
+| Table S2 | `python/pdml` (`run_mc_sweep.py`, `run_mc_final.py`, `run_mc3.py`) | identical |
+| Table S3 | `python/pdml/code/run_final_D.py` | identical |
+| Table S4 | `python/pdml/code/complexity_final.py` | identical |
 | Table S5 | `python/paper/mp_card.py`; MATLAB `run_mp_card` | identical |
 | Tables S6–S8 | `python/independent/run_12B.py` | identical |
 | Tables S9–S10 | `python/independent/run_extra.py` | identical |
@@ -65,10 +70,12 @@ cd matlab/doa_sml; test_all
 | Table S12 | `python/paper/e2_rates.py` | identical |
 | Table S13 | `python/paper/e3_gen.py` + `an_gen.py`, `e3_gn.py` + `an_gn.py` | identical |
 | Lemma S3 (bounds used in the proof of Theorem 10) | `python/paper/chk_thm.py` | — |
-| Tables S14–S17 (windowed beamspace PDML) | not included in this release | |
+| Table S14 | `python/window` (`tables.py`, `eta.py`, `opt_windows.py`, `opt_robust.py`) | identical |
+| Table S15 | `python/window/sinr_loading.py` | identical |
+| Table S16 | `python/window/mc_pipe05.py`, `mc_report.py` | identical (Monte Carlo results agree to a relative 2e-8) |
+| Table S17 | `python/window/cost05.py` | identical |
 
-The outputs of the re-checks are in `python/paper/reference/`, `python/independent/reference/` and
-`python/sobi_info/logs/`.
+The outputs of the re-checks are in the `reference/` folders and in `python/sobi_info/logs/`.
 
 ## Notes on reproducibility
 - Random seeds are fixed inside the scripts, except `mc_T.py`, which takes the seed on the command line.

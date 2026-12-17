@@ -1,0 +1,3 @@
+K=3              SNR=20 T=1000 n=300 | PDML mean: theory   0.25 MC   0.28 dB | worst angle: theory   0.82 MC   0.33 dB | MC/theory 1.011 | plain DML MC  21.48 dB | 3s
+Delta=3          SNR=20 T=1000 n=300 | PDML mean: theory   0.43 MC   0.42 dB | worst angle: theory   1.89 MC   2.16 dB | MC/theory 1.004 | plain DML MC   9.48 dB | 2s
+Delta=12         SNR=10 T=1000 n=400 | PDML mean: theory   0.06 MC   0.09 dB | worst angle: theory   0.13 MC   0.36 dB | MC/theory 1.010 | plain DML MC   4.59 dB | 3s

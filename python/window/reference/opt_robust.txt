@@ -1,0 +1,10 @@
+same 200 geometries as tables.json; window free part frozen at its nominal optimum, nulls track the far angles
+Ns=13 l=1 NB= 4 | SINR window: median 10.82 p90 20.12 | frozen optimal: median  2.19 p90  7.73 dB
+Ns=12 l=1 NB= 5 | SINR window: median  3.37 p90  8.57 | frozen optimal: median  0.47 p90  2.29 dB
+Ns=10 l=1 NB= 7 | SINR window: median  0.67 p90  2.49 | frozen optimal: median  0.08 p90  0.41 dB
+Ns= 8 l=1 NB= 9 | SINR window: median  0.11 p90  0.46 | frozen optimal: median  0.03 p90  0.20 dB
+Ns=10 l=2 NB= 4 | SINR window: median  1.39 p90  4.65 | frozen optimal: median  0.43 p90  1.30 dB
+Ns= 8 l=2 NB= 5 | SINR window: median  0.37 p90  1.27 | frozen optimal: median  0.19 p90  0.58 dB
+Ns= 6 l=2 NB= 6 | SINR window: median  0.80 p90  1.70 | frozen optimal: median  0.18 p90  0.57 dB
+Ns= 7 l=3 NB= 4 | SINR window: median  1.13 p90  2.48 | frozen optimal: median  0.44 p90  1.25 dB
+Ns= 4 l=4 NB= 4 | SINR window: median  8.30 p90 12.79 | frozen optimal: median  8.30 p90 12.79 dB

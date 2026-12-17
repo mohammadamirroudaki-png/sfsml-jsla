@@ -1,0 +1,6 @@
+[B_s cross blocks closed form] K=2: rel err 1.13e-16
+[B_s cross blocks closed form] K=2: rel err 9.22e-17
+[B_s cross blocks closed form] K=3: rel err 8.71e-16
+{'snr': 0, 'Delta': 3}  max |corr| between groups: 0.015
+{'snr': -5, 'Delta': 2}  max |corr| between groups: 0.026
+{'snr': 0}  max |corr| between groups: 0.026

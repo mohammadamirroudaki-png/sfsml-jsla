@@ -1,0 +1,4 @@
+nominal coupling factors (g1, g2): [[0.649 0.68 ]
+ [0.959 0.924]]
+worst-angle coupling factor over 200 geometries: median 0.891 (Vc/C = -9.61 dB), p90 0.965
+certificate prediction for lambda=4 (worst angle): median 5.65 dB, p90 5.90 dB (table: 5.65 / 5.90)

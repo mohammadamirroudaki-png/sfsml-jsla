@@ -1,0 +1,37 @@
+Delta=40               K=2 SNR= 10.00 | exact  0.0098 | 1st  0.0101 | c2  0.0102 | c1  0.0372 dB | chain True | (act-1)/(c2-1)>=0.967 | L err 1.4e-14
+Delta=20               K=2 SNR= 10.00 | exact  0.1252 | 1st  0.1271 | c2  0.1271 | c1  0.1535 dB | chain True | (act-1)/(c2-1)>=0.967 | L err 1.4e-15
+Delta=12               K=2 SNR= 10.00 | exact  0.1291 | 1st  0.1503 | c2  0.1309 | c1  0.1581 dB | chain True | (act-1)/(c2-1)>=0.967 | L err 4.1e-16
+Delta=8                K=2 SNR= 10.00 | exact  0.8147 | 1st  0.9125 | c2  0.8466 | c1  0.8775 dB | chain True | (act-1)/(c2-1)>=0.959 | L err 1.1e-15
+Delta=4                K=2 SNR= 10.00 | exact  4.0485 | 1st  5.1688 | c2  4.0803 | c1  4.0987 dB | chain True | (act-1)/(c2-1)>=0.964 | L err 5.3e-16
+Delta=3                K=2 SNR= 10.00 | exact  6.1560 | 1st  8.4126 | c2  6.1843 | c1  6.2009 dB | chain True | (act-1)/(c2-1)>=0.971 | L err 5.7e-16
+Delta=2                K=2 SNR= 10.00 | exact  8.2863 | 1st 12.8432 | c2  8.3044 | c1  8.3237 dB | chain True | (act-1)/(c2-1)>=0.971 | L err 8.2e-16
+rho2=0.0               K=2 SNR= 10.00 | exact  1.0056 | 1st  1.1534 | c2  1.0182 | c1  1.0504 dB | chain True | (act-1)/(c2-1)>=0.959 | L err 1.5e-15
+rho2=0.3               K=2 SNR= 10.00 | exact  0.7666 | 1st  0.8777 | c2  0.7790 | c1  0.8128 dB | chain True | (act-1)/(c2-1)>=0.960 | L err 6.8e-16
+rho2=0.5               K=2 SNR= 10.00 | exact  0.7566 | 1st  0.8745 | c2  0.7749 | c1  0.8087 dB | chain True | (act-1)/(c2-1)>=0.960 | L err 1.7e-15
+rho2=0.65              K=2 SNR= 10.00 | exact  0.8857 | 1st  1.0379 | c2  0.9162 | c1  0.9492 dB | chain True | (act-1)/(c2-1)>=0.960 | L err 1.1e-15
+rho2=0.68              K=2 SNR= 10.00 | exact  0.9360 | 1st  1.1018 | c2  0.9707 | c1  1.0033 dB | chain True | (act-1)/(c2-1)>=0.960 | L err 1.4e-15
+Doppler                K=2 SNR=  0.00 | exact  4.3460 | 1st  8.5622 | c2  4.5694 | c1  4.8280 dB | chain True | (act-1)/(c2-1)>=0.781 | L err 2.2e-15
+Doppler                K=2 SNR= 10.00 | exact  1.7126 | 1st  2.0902 | c2  1.7466 | c1  1.7752 dB | chain True | (act-1)/(c2-1)>=0.963 | L err 2.2e-15
+Doppler                K=2 SNR= 20.00 | exact  0.2535 | 1st  0.2605 | c2  0.2543 | c1  0.2579 dB | chain True | (act-1)/(c2-1)>=0.996 | L err 2.2e-15
+Doppler                K=2 SNR= 30.00 | exact  0.0267 | 1st  0.0268 | c2  0.0267 | c1  0.0271 dB | chain True | (act-1)/(c2-1)>=1.000 | L err 2.2e-15
+K=3                    K=3 SNR=  0.00 | exact  9.2828 | 1st 13.5010 | c2  9.7556 | c1  9.9774 dB | chain True | (act-1)/(c2-1)>=0.796 | L err 5.0e-15
+K=3                    K=3 SNR= 10.00 | exact  4.4033 | 1st  4.9682 | c2  4.4664 | c1  4.4845 dB | chain True | (act-1)/(c2-1)>=0.952 | L err 5.0e-15
+K=3                    K=3 SNR= 20.00 | exact  0.8248 | 1st  0.8419 | c2  0.8268 | c1  0.8303 dB | chain True | (act-1)/(c2-1)>=0.994 | L err 5.0e-15
+K=3                    K=3 SNR= 30.00 | exact  0.0917 | 1st  0.0919 | c2  0.0917 | c1  0.0922 dB | chain True | (act-1)/(c2-1)>=0.999 | L err 5.0e-15
+random #1              K=2 SNR= 14.85 | exact  0.8898 | 1st  0.9068 | c2  0.8943 | c1  0.9026 dB | chain True | (act-1)/(c2-1)>=0.994 | L err 2.3e-15
+random #2              K=2 SNR= 23.50 | exact  0.0010 | 1st  0.0010 | c2  0.0010 | c1  0.0023 dB | chain True | (act-1)/(c2-1)>=0.999 | L err 1.3e-15
+random #3              K=2 SNR= 14.54 | exact  0.0116 | 1st  0.0118 | c2  0.0117 | c1  0.0212 dB | chain True | (act-1)/(c2-1)>=0.993 | L err 1.9e-15
+random #4              K=2 SNR= 21.54 | exact  0.0189 | 1st  0.0189 | c2  0.0189 | c1  0.0208 dB | chain True | (act-1)/(c2-1)>=0.999 | L err 2.8e-15
+random #5              K=2 SNR=  7.91 | exact  0.3673 | 1st  0.3944 | c2  0.3900 | c1  0.4356 dB | chain True | (act-1)/(c2-1)>=0.939 | L err 1.5e-15
+random #6              K=3 SNR= -1.20 | exact  5.7757 | 1st  8.9737 | c2  6.0286 | c1  6.2230 dB | chain True | (act-1)/(c2-1)>=0.801 | L err 5.6e-16
+random #7              K=2 SNR=  0.63 | exact  0.1018 | 1st  0.1191 | c2  0.1214 | c1  0.3920 dB | chain True | (act-1)/(c2-1)>=0.837 | L err 2.3e-15
+random #8              K=2 SNR= -3.94 | exact  7.8762 | 1st 13.2576 | c2  8.8332 | c1  9.2563 dB | chain True | (act-1)/(c2-1)>=0.772 | L err 1.7e-15
+random #9              K=3 SNR=  3.12 | exact  1.1023 | 1st  1.2591 | c2  1.1834 | c1  1.3015 dB | chain True | (act-1)/(c2-1)>=0.893 | L err 3.8e-15
+random #10             K=2 SNR= 20.60 | exact  3.2400 | 1st  3.2904 | c2  3.2473 | c1  3.2490 dB | chain True | (act-1)/(c2-1)>=0.997 | L err 6.0e-16
+random #11             K=2 SNR= -4.55 | exact 11.1171 | 1st 20.8013 | c2 12.4519 | c1 12.7973 dB | chain True | (act-1)/(c2-1)>=0.611 | L err 9.5e-16
+random #12             K=2 SNR= 14.13 | exact  0.0051 | 1st  0.0051 | c2  0.0052 | c1  0.0165 dB | chain True | (act-1)/(c2-1)>=0.981 | L err 9.2e-14
+random #13             K=2 SNR=  7.15 | exact  5.6623 | 1st  6.0712 | c2  5.8055 | c1  5.8237 dB | chain True | (act-1)/(c2-1)>=0.956 | L err 2.7e-15
+random #14             K=3 SNR=  2.33 | exact  0.9511 | 1st  1.0580 | c2  1.0535 | c1  1.1801 dB | chain True | (act-1)/(c2-1)>=0.879 | L err 2.4e-15
+random #15             K=2 SNR= 20.64 | exact  0.0357 | 1st  0.0359 | c2  0.0358 | c1  0.0388 dB | chain True | (act-1)/(c2-1)>=0.997 | L err 1.8e-15
+random #16             K=3 SNR= 13.00 | exact  0.1456 | 1st  0.1487 | c2  0.1477 | c1  0.1624 dB | chain True | (act-1)/(c2-1)>=0.981 | L err 3.6e-15
+ALL chains hold: True over 36 configs; min (act-1)/(c2-1) = 0.611; max L err 9.2e-14; max kappa err 2.2e-10; time 4s

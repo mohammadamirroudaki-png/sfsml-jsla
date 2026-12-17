@@ -1,0 +1,40 @@
+N=16  (shared per data set: R(0) 1.36e+05, SOBI 5.24e+04 CMA)
+  G=25
+    joint PDML (all 4 angles)            per group  2.93e+05 | speed-up/group      1.0 | total      1.0 | w/o R(0)      1.0
+    direct injection                     per group  9.74e+03 | speed-up/group     30.1 | total      3.7 | w/o R(0)      8.9
+    direct + derivative cols             per group  1.16e+04 | speed-up/group     25.3 | total      3.7 | w/o R(0)      8.4
+    SINR window Ns=8 l=1 NB=9            per group  1.01e+04 | speed-up/group     28.9 | total      3.7 | w/o R(0)      8.8
+    SINR window Ns=6 l=2 NB=6            per group  6.23e+03 | speed-up/group     47.1 | total      3.9 | w/o R(0)      9.9
+    SINR window Ns=8 l=2 NB=5            per group  7.48e+03 | speed-up/group     39.2 | total      3.8 | w/o R(0)      9.5
+    SINR window Ns=7 l=3 NB=4            per group  5.84e+03 | speed-up/group     50.2 | total      3.9 | w/o R(0)     10.0
+    SINR window Ns=4 l=4 NB=4 (non-overlap) per group  4.06e+03 | speed-up/group     72.2 | total      3.9 | w/o R(0)     10.6
+  G=200
+    joint PDML (all 4 angles)            per group  1.47e+09 | speed-up/group      1.0 | total      1.0 | w/o R(0)      1.0
+    direct injection                     per group   4.5e+05 | speed-up/group   3256.9 | total   2693.7 | w/o R(0)   3078.0
+    direct + derivative cols             per group  4.63e+05 | speed-up/group   3165.2 | total   2630.6 | w/o R(0)   2995.9
+    SINR window Ns=8 l=1 NB=9            per group  3.07e+05 | speed-up/group   4770.4 | total   3651.8 | w/o R(0)   4395.9
+    SINR window Ns=6 l=2 NB=6            per group  2.38e+05 | speed-up/group   6166.8 | total   4417.5 | w/o R(0)   5555.1
+    SINR window Ns=8 l=2 NB=5            per group  2.18e+05 | speed-up/group   6728.1 | total   4698.2 | w/o R(0)   6006.4
+    SINR window Ns=7 l=3 NB=4            per group  1.95e+05 | speed-up/group   7524.4 | total   5073.2 | w/o R(0)   6633.1
+    SINR window Ns=4 l=4 NB=4 (non-overlap) per group  1.93e+05 | speed-up/group   7614.7 | total   5114.0 | w/o R(0)   6703.2
+  optional joint GN step: 599 CMA per group
+N=32  (shared per data set: R(0) 5.28e+05, SOBI 1.99e+05 CMA)
+  G=25
+    joint PDML (all 4 angles)            per group     3e+05 | speed-up/group      1.0 | total      1.0 | w/o R(0)      1.0
+    direct injection                     per group  1.79e+04 | speed-up/group     16.7 | total      1.7 | w/o R(0)      3.4
+    direct + derivative cols             per group  2.16e+04 | speed-up/group     13.9 | total      1.7 | w/o R(0)      3.3
+    SINR window Ns=11 l=3 NB=8           per group  1.45e+04 | speed-up/group     20.7 | total      1.8 | w/o R(0)      3.5
+    SINR window Ns=12 l=4 NB=6           per group  1.56e+04 | speed-up/group     19.3 | total      1.7 | w/o R(0)      3.5
+    SINR window Ns=14 l=2 NB=10          per group  2.46e+04 | speed-up/group     12.2 | total      1.7 | w/o R(0)      3.2
+    SINR window Ns=8 l=8 NB=4 (non-overlap) per group  6.89e+03 | speed-up/group     43.4 | total      1.8 | w/o R(0)      3.7
+    SINR window Ns=4 l=4 NB=8 (non-overlap) per group  6.53e+03 | speed-up/group     45.9 | total      1.8 | w/o R(0)      3.8
+  G=200
+    joint PDML (all 4 angles)            per group  1.47e+09 | speed-up/group      1.0 | total      1.0 | w/o R(0)      1.0
+    direct injection                     per group  7.94e+05 | speed-up/group   1846.4 | total   1267.1 | w/o R(0)   1641.0
+    direct + derivative cols             per group  8.21e+05 | speed-up/group   1787.7 | total   1239.1 | w/o R(0)   1594.4
+    SINR window Ns=11 l=3 NB=8           per group   2.9e+05 | speed-up/group   5052.3 | total   2243.9 | w/o R(0)   3762.7
+    SINR window Ns=12 l=4 NB=6           per group  2.48e+05 | speed-up/group   5910.2 | total   2398.5 | w/o R(0)   4218.7
+    SINR window Ns=14 l=2 NB=10          per group  3.45e+05 | speed-up/group   4250.7 | total   2070.5 | w/o R(0)   3299.3
+    SINR window Ns=8 l=8 NB=4 (non-overlap) per group  1.96e+05 | speed-up/group   7479.1 | total   2621.6 | w/o R(0)   4961.6
+    SINR window Ns=4 l=4 NB=8 (non-overlap) per group  2.81e+05 | speed-up/group   5217.1 | total   2275.8 | w/o R(0)   3853.3
+  optional joint GN step: 1175 CMA per group

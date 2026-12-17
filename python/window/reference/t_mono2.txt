@@ -1,0 +1,2 @@
+(a) per-angle monotonicity, random nested E: violations 30 / 2000, worst relative decrease -9.65e-01
+(b) overlap nesting (same window, stride l | l'), same-data model: violations 0 / 726, worst 0.00e+00

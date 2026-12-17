@@ -13,3 +13,8 @@ python/sobi_info/figures/*
 python/paper/*.pdf
 matlab/doa_sml/*.png
 matlab/doa_sml/*.pdf
+python/pdml/logs/*
+!python/pdml/logs/.gitkeep
+python/window/*.json
+!python/window/opt_windows.json
+!python/window/tables.json
